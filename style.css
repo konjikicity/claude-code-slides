@@ -166,6 +166,14 @@
   font-weight: 900;
   margin-bottom: 0.7rem;
 }
+.card .ct .ver {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.06);
+  color: var(--muted);
+}
 .card .cb {
   color: var(--muted);
   font-size: 1rem;

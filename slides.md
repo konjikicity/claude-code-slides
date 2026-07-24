@@ -212,18 +212,22 @@ title: モデル
   <p class="lead">賢さ・速さ・コストのバランスが違う。<strong><code>/model</code></strong> で切り替え。</p>
 </div>
 
-<div class="cards c3">
+<div class="cards c4">
   <div class="card" style="border-color:#8b7fc7">
-    <div class="ct">🧠 Opus</div>
+    <div class="ct">🧠 Opus <span class="ver">v4.8</span></div>
     <div class="cb">最上位で<strong>いちばん賢い</strong>。難しい設計・大規模リファクタ・長時間の自律作業に。重い分コストは高め。</div>
   </div>
   <div class="card" style="border-color:#3a9e8f">
-    <div class="ct">⚖️ Sonnet</div>
+    <div class="ct">⚖️ Sonnet <span class="ver">v5</span></div>
     <div class="cb"><strong>賢さと速さのバランス型</strong>。日常のコーディングはこれで十分。迷ったらここから。</div>
   </div>
   <div class="card" style="border-color:#e0a93b">
-    <div class="ct">⚡ Haiku</div>
+    <div class="ct">⚡ Haiku <span class="ver">v4.5</span></div>
     <div class="cb"><strong>最速・低コスト</strong>。軽いタスクや素早い応答向き。大量に回したい処理に。</div>
+  </div>
+  <div class="card" style="border-color:#c77f9e">
+    <div class="ct">📖 Fable <span class="ver">v5</span></div>
+    <div class="cb"><strong>創作・文章表現に特化</strong>。物語やクリエイティブなライティング向き。コーディングよりナラティブ用途に。</div>
   </div>
 </div>
 
