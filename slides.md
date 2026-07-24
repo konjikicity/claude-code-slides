@@ -227,7 +227,7 @@ title: モデル
   </div>
 </div>
 
-<div class="note">💡 <strong>使い分け：</strong>基本は <strong>Sonnet</strong>、難所だけ <strong>Opus</strong>、軽作業は <strong>Haiku</strong>。<code>/model</code> で固定でき、<code>settings.json</code> の <code>model</code> でも指定可能。ただ並列で作業しない場合は<strong>Opus</strong>で固定が無難</div>
+<div class="note">💡 <strong>使い分け：</strong>基本は <strong>Sonnet</strong>、難所だけ <strong>Opus</strong>、軽作業は <strong>Haiku</strong>。<code>/model</code> で固定でき、<code>settings.json</code> の <code>model</code> でも指定可能。ただ並列で作業しない場合は<strong>Opus</strong>で固定が無難。<br>🧭 <strong>OpusPlan（<code>/model opusplan</code>）：</strong>Plan モードは <strong>Opus</strong> で計画、実装フェーズは <strong>Sonnet</strong> に自動で切り替わる<strong>ハイブリッド</strong>。賢さと速さ・コストのいいとこ取り。</div>
 
 <Foot r="05 / Model" />
 
