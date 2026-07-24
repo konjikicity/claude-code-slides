@@ -514,7 +514,7 @@ title: 自分の設定
 
   <div class="githubbox">
     <div class="gt">🔗 GitHub</div>
-    <div class="gl">https://github.com/konjikicity/dotfiles</div>
+    <a class="gl" href="https://github.com/konjikicity/dotfiles" target="_blank" rel="noopener">https://github.com/konjikicity/dotfiles</a>
   </div>
   </div>
 </div>
@@ -549,7 +549,7 @@ title: まとめ
 </div>
 
 <div class="refbox">
-  <div class="rl">📚 <strong>参考：</strong>公式ドキュメント <code>docs.claude.com/claude-code</code> ／ 私の設定 <code>https://github.com/konjikicity/dotfiles</code></div>
+  <div class="rl">📚 <strong>参考：</strong>公式ドキュメント <a href="https://docs.claude.com/claude-code" target="_blank" rel="noopener"><code>docs.claude.com/claude-code</code></a> ／ 私の設定 <a href="https://github.com/konjikicity/dotfiles" target="_blank" rel="noopener"><code>https://github.com/konjikicity/dotfiles</code></a></div>
 </div>
 
 <Foot r="Thank you!" />
