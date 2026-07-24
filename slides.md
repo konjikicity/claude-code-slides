@@ -33,15 +33,17 @@ title: Agenda
 
 <div class="agenda">
   <div class="agitem"><span class="an">1</span>Claude Code とは？ 🤖</div>
-  <div class="agitem"><span class="an">6</span>CLAUDE.md 📝</div>
+  <div class="agitem"><span class="an">7</span>コマンド ⌨️</div>
   <div class="agitem"><span class="an">2</span>plan（プラン）💳</div>
-  <div class="agitem"><span class="an">7</span>settings.json ⚙️</div>
+  <div class="agitem"><span class="an">8</span>CLAUDE.md 📝</div>
   <div class="agitem"><span class="an">3</span>インストール 📦</div>
-  <div class="agitem"><span class="an">8</span>その他機能 🧩</div>
-  <div class="agitem"><span class="an">4</span>mode（モード）🎛️</div>
-  <div class="agitem"><span class="an">9</span>アンチパターン ⚠️</div>
-  <div class="agitem"><span class="an">5</span>コマンド ⌨️</div>
-  <div class="agitem"><span class="an">10</span>自分の設定 🗂️</div>
+  <div class="agitem"><span class="an">9</span>settings.json ⚙️</div>
+  <div class="agitem"><span class="an">4</span>用語ミニ辞典 📖</div>
+  <div class="agitem"><span class="an">10</span>その他機能 🧩</div>
+  <div class="agitem"><span class="an">5</span>モデル 🧠</div>
+  <div class="agitem"><span class="an">11</span>アンチパターン ⚠️</div>
+  <div class="agitem"><span class="an">6</span>mode（モード）🎛️</div>
+  <div class="agitem"><span class="an">12</span>自分の設定 🗂️</div>
 </div>
 
 <Foot r="Agenda" />
@@ -174,7 +176,7 @@ title: 用語ミニ辞典
 ---
 
 <div class="hd">
-  <div class="tagrow"><span class="numbadge">3</span><span class="sectag">インストール 📦</span></div>
+  <div class="tagrow"><span class="numbadge">4</span><span class="sectag">用語ミニ辞典 📖</span></div>
   <h1>覚えておきたい用語</h1>
   <p class="lead">Claude Code を使う上で頻出のキーワード。<strong>コンテキスト</strong>と<strong>トークン</strong>を押さえれば十分。</p>
 </div>
@@ -198,16 +200,45 @@ title: 用語ミニ辞典
   </div>
 </div>
 
-<Foot r="03 / 用語" />
+<Foot r="04 / 用語" />
+
+---
+title: モデル
+---
+
+<div class="hd">
+  <div class="tagrow"><span class="numbadge">5</span><span class="sectag">モデル 🧠</span></div>
+  <h1>用途に合わせてモデルを選べる</h1>
+  <p class="lead">賢さ・速さ・コストのバランスが違う。<strong><code>/model</code></strong> で切り替え。</p>
+</div>
+
+<div class="cards c3">
+  <div class="card" style="border-color:#8b7fc7">
+    <div class="ct">🧠 Opus</div>
+    <div class="cb">最上位で<strong>いちばん賢い</strong>。難しい設計・大規模リファクタ・長時間の自律作業に。重い分コストは高め。</div>
+  </div>
+  <div class="card" style="border-color:#3a9e8f">
+    <div class="ct">⚖️ Sonnet</div>
+    <div class="cb"><strong>賢さと速さのバランス型</strong>。日常のコーディングはこれで十分。迷ったらここから。</div>
+  </div>
+  <div class="card" style="border-color:#e0a93b">
+    <div class="ct">⚡ Haiku</div>
+    <div class="cb"><strong>最速・低コスト</strong>。軽いタスクや素早い応答向き。大量に回したい処理に。</div>
+  </div>
+</div>
+
+<div class="note">💡 <strong>使い分け：</strong>基本は <strong>Sonnet</strong>、難所だけ <strong>Opus</strong>、軽作業は <strong>Haiku</strong>。<code>/model</code> で固定でき、<code>settings.json</code> の <code>model</code> でも指定可能。ただ並列で作業しない場合は<strong>Opus</strong>で固定が無難</div>
+
+<Foot r="05 / Model" />
 
 ---
 title: mode（権限モード）
 ---
 
 <div class="hd">
-  <div class="tagrow"><span class="numbadge">4</span><span class="sectag">mode（権限モード）🎛️</span></div>
+  <div class="tagrow"><span class="numbadge">6</span><span class="sectag">mode（権限モード）🎛️</span></div>
   <h1>「どこまで自動でやらせるか」を決めれる</h1>
-  <p class="lead"><strong>Shift + Tab</strong> でモードを循環切替。作業のリスクに応じて使い分けるのがコツ。</p>
+  <p class="lead"><strong>Shift + Tab</strong> でモードを切替可能。作業によって使い分けれる</p>
 </div>
 
 <div class="cards c4">
@@ -234,16 +265,16 @@ title: mode（権限モード）
   <span class="pill">Shift+Tab で切り替えれる</span>
 </div>
 
-<Foot r="04 / Mode" />
+<Foot r="06 / Mode" />
 
 ---
 title: コマンド
 ---
 
 <div class="hd">
-  <div class="tagrow"><span class="numbadge">5</span><span class="sectag">よく使うコマンド ⌨️</span></div>
+  <div class="tagrow"><span class="numbadge">7</span><span class="sectag">よく使うコマンド ⌨️</span></div>
   <h1>「/」で呼び出す便利コマンド</h1>
-  <p class="lead">入力欄で <code>/</code> を打つと一覧が出る。作業のリズムを崩さず、<strong>よく使うものだけ</strong>覚えておけばOK。</p>
+  <p class="lead">入力欄で <code>/</code> を打つと一覧が出る。<strong>よく使うものだけ</strong>覚えておけばOK。</p>
 </div>
 
 <div class="cards c4">
@@ -283,14 +314,14 @@ title: コマンド
 
 <div class="note">✍️ <strong>自作コマンド：</strong><code>.claude/commands/</code> に <code>名前.md</code> を置くと <code>/名前</code> で実行できる。<code>$ARGUMENTS</code> で引数も渡せる。チームで共有すれば定型作業をワンコマンド化。</div>
 
-<Foot r="05 / Commands" />
+<Foot r="07 / Commands" />
 
 ---
 title: CLAUDE.md
 ---
 
 <div class="hd">
-  <div class="tagrow"><span class="numbadge">6</span><span class="sectag">CLAUDE.md 📝</span></div>
+  <div class="tagrow"><span class="numbadge">8</span><span class="sectag">CLAUDE.md 📝</span></div>
   <h1>Claude に読ませる“社内ルール＆メモ”</h1>
   <p class="lead">毎回自動で読み込まれる指示書。<strong>やってほしいこと・禁止事項・書き方の癖</strong>をここに書く。<code>/init</code> で雛形生成。</p>
 </div>
@@ -332,14 +363,14 @@ title: CLAUDE.md
   </div>
 </div>
 
-<Foot r="06 / CLAUDE.md" />
+<Foot r="08 / CLAUDE.md" />
 
 ---
 title: settings.json
 ---
 
 <div class="hd">
-  <div class="tagrow"><span class="numbadge">7</span><span class="sectag">settings.json ⚙️</span></div>
+  <div class="tagrow"><span class="numbadge">9</span><span class="sectag">settings.json ⚙️</span></div>
   <h1>挙動をコントロールする設定ファイル</h1>
   <p class="lead">権限・フック・モデル・表示などをまとめて定義。<strong>user / project / local</strong> の3スコープで上書きできる。</p>
 </div>
@@ -379,16 +410,16 @@ your-project/
   </div>
 </div>
 
-<Foot r="07 / settings.json" />
+<Foot r="09 / settings.json" />
 
 ---
 title: その他機能
 ---
 
 <div class="hd">
-  <div class="tagrow"><span class="numbadge">8</span><span class="sectag">その他機能 🧩</span></div>
-  <h1>拡張して“自分たち仕様”にする</h1>
-  <p class="lead">標準機能に加えて、この3つを知っておくと一気に世界が広がる。</p>
+  <div class="tagrow"><span class="numbadge">10</span><span class="sectag">その他機能 🧩</span></div>
+  <h1>拡張できる機能もある</h1>
+  <p class="lead">標準機能に加えて、大きくこの3つ</p>
 </div>
 
 <div class="cards c3">
@@ -406,24 +437,16 @@ title: その他機能
   </div>
 </div>
 
-<div class="pillrow">
-  <span style="font-weight:900;color:#4a443f">＋ さらに：</span>
-  <span class="pill">👥 サブエージェント</span>
-  <span class="pill">⌨️ スラッシュコマンド</span>
-  <span class="pill">🪝 hooks</span>
-  <span class="pill">🎨 Artifacts</span>
-</div>
-
-<Foot r="08 / More" />
+<Foot r="10 / More" />
 
 ---
 title: アンチパターン
 ---
 
 <div class="hd">
-  <div class="tagrow"><span class="numbadge">9</span><span class="sectag">アンチパターン ⚠️</span></div>
+  <div class="tagrow"><span class="numbadge">11</span><span class="sectag">アンチパターン ⚠️</span></div>
   <h1>やりがちな NG と回避策</h1>
-  <p class="lead">便利だからこそ、雑に使うと事故る。<strong>よくある落とし穴</strong>と抜け方をまとめて。</p>
+  <p class="lead">twitterでよく見るデータが消えたみたいな人はこれやってない</p>
 </div>
 
 <div class="cards c2">
@@ -457,26 +480,26 @@ title: アンチパターン
   </div>
 </div>
 
-<Foot r="09 / Anti-patterns" />
+<Foot r="11 / Anti-patterns" />
 
 ---
 title: 自分の設定
 ---
 
 <div class="hd">
-  <div class="tagrow"><span class="numbadge">10</span><span class="sectag">自分の設定 🗂️</span></div>
-  <h1>私の設定を dotfiles で公開しています</h1>
-  <p class="lead"><code>~/.claude</code> の設定を <strong>.dotfiles</strong> リポジトリに集約して git 管理。<code>install.sh</code> でどのマシンでも一発再現。</p>
+  <div class="tagrow"><span class="numbadge">12</span><span class="sectag">自分の設定 🗂️</span></div>
+  <h1>dotfiles で公開</h1>
+  <p class="lead"><code>~/.claude</code> の設定を <strong>.dotfiles</strong> リポジトリに集約して git 管理してます</p>
 </div>
 
 <div class="two">
   <div>
-    <div class="subhead">⭐ こだわりポイント</div>
+    <div class="subhead">ポイント</div>
     <ul class="check">
       <li>権限を allow/deny/ask で三段管理（force push・rm をガード）</li>
       <li>Stop / 権限要求フックで<strong>効果音</strong>を鳴らす 🔔</li>
       <li>コンテキスト70%で<strong>早め自動コンパクト</strong></li>
-      <li>コスト・残量を出す <strong>statusLine</strong> と <code>/hard-review</code></li>
+      <li>コスト・残量を出す <strong>statusLine</strong></li>
     </ul>
   </div>
   <div>
@@ -491,21 +514,20 @@ title: 自分の設定
 
   <div class="githubbox">
     <div class="gt">🔗 GitHub</div>
-    <div class="gl">github.com/&lt;account&gt;/dotfiles</div>
-    <div class="gs">※ push 後に正式URLへ差し替え</div>
+    <div class="gl">https://github.com/konjikicity/dotfiles</div>
   </div>
   </div>
 </div>
 
-<Foot r="10 / My setup" />
+<Foot r="12 / My setup" />
 
 ---
 title: まとめ
 ---
 
 <div class="hd">
-  <div class="tagrow"><span class="sectag">🏁 WRAP UP</span></div>
-  <h1>まずはこの3ステップから 🙌</h1>
+  <div class="tagrow"><span class="sectag">🏁 まとめ</span></div>
+  <h1>とりあえずここから 🙌</h1>
 </div>
 
 <div class="wcards">
@@ -517,7 +539,7 @@ title: まとめ
   <div class="wcard">
     <div class="wn">②</div>
     <div class="wt">CLAUDE.md を書く</div>
-    <div class="wb">チームのルールと作法を <code>./CLAUDE.md</code> に。まずは数行でOK。</div>
+    <div class="wb">チームのルールと作法を <code>./CLAUDE.md</code> に記載</div>
   </div>
   <div class="wcard">
     <div class="wn">③</div>
@@ -527,8 +549,7 @@ title: まとめ
 </div>
 
 <div class="refbox">
-  <div class="rl">📚 <strong>参考：</strong>公式ドキュメント <code>docs.claude.com/claude-code</code> ／ 私の設定 <code>github.com/&lt;account&gt;/dotfiles</code></div>
-  <div class="sub">困ったら聞いてください。みんなで使い倒していきましょう 🚀</div>
+  <div class="rl">📚 <strong>参考：</strong>公式ドキュメント <code>docs.claude.com/claude-code</code> ／ 私の設定 <code>https://github.com/konjikicity/dotfiles</code></div>
 </div>
 
 <Foot r="Thank you!" />
